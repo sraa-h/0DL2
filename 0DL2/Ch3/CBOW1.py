@@ -5,7 +5,7 @@ from common.layers import MutMul
 
 #サンプルのコンテキストデータ
 c0 = np.array([[1, 0, 0, 0, 0, 0, 0]])
-c1 = np.array([[0, 1, 0, 0, 0, 0, 0]])
+c1 = np.array([[0, 0, 1, 0, 0, 0, 0]])
 
 #重みの初期化
 W_in = np.random.randn(7, 3)
